@@ -6,9 +6,7 @@ Une passerelle entre un vieil ERP et un outil de suivi moderne. Chaque nuit, l'E
 
 **Perl, de 5.10.1 à la dernière version · modules de base uniquement · copybook COBOL · CP850 · Test::More**
 
-## Le brief
-
-> Ce projet est un cas d'étude. Le client est fictif ; le brief sert à justifier les choix techniques.
+## Le besoin
 
 Une coopérative agricole enregistre les apports de grain de ses adhérents dans un ERP des années 1990, installé sur un vieux serveur Unix. Chaque nuit, l'ERP exporte les apports du jour dans un fichier texte. La coopérative vient d'adopter un outil de suivi en ligne, qui importe du CSV.
 
